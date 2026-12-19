@@ -3,13 +3,26 @@
 Aspiring CyberSecurity building hands-on skills through home labs
 and documented projects. Currently studying for CEH.
 
-🔍 **Currently focused on:** Linux OS Fundamentals
+🔍 **Currently focused on:** 
+- Linux OS Fundamentals
+- Networking Fundamentals
+- Ethical Hacking
+- Vulnerability Assessment
+- Penetration Testing
 
-🛠️ **Tools I work with:** VM, Kali Linux, OpenVPN, nmap, FTP
+🛠️ **Tools I work with:** 
+- Kali Linux
+- Nmap
+- OpenVPN
+- FTP
+- Redis
+- Wireshark
+- VirtualBox
 
 📂 **Featured Projects:**
-- [Meow](https://labs.hackthebox.com/achievement/machine/4334606/394)— Identifying Open Ports
-- [Fawn](https://labs.hackthebox.com/achievement/machine/4334606/393) — Understanding about FTP and its ports and downloading the files.
+- [Meow](https://labs.hackthebox.com/achievement/machine/4334606/394)— Identifying Open Ports and understanding network scanning
+- [Fawn](https://labs.hackthebox.com/achievement/machine/4334606/393) — Learning FTP enumeration and file transfers.
+- [Redeemer](https://app.hackthebox.com/machines/Redeemer) - Understanding Redis, port scanning and database enumeration.
 - [Project 3 Name](link) — one-line description
 
 
