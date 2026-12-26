@@ -23,6 +23,6 @@ and documented projects. Currently studying for CEH.
 - [Meow](https://labs.hackthebox.com/achievement/machine/4334606/394)— Identifying Open Ports and understanding network scanning
 - [Fawn](https://labs.hackthebox.com/achievement/machine/4334606/393) — Learning FTP enumeration and file transfers.
 - [Redeemer](https://app.hackthebox.com/machines/Redeemer) - Understanding Redis, port scanning and database enumeration.
-- [Project 3 Name](link) — one-line description
+- [Linux Fundamentals](https://academy.hackthebox.com/achievement/2906563/18) — Completed Linux Fundamentals
 
 
